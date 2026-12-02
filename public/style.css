@@ -119,3 +119,6 @@ body{display:block;padding:0;overflow:hidden;background:radial-gradient(circle a
   .chat-form{padding:5px}
 }
 @media(max-width:350px){.game-screen{padding:6px}.player-seat{width:45px}.player-avatar{width:34px;height:34px}.player-name{max-width:48px;font-size:8px}.kiss-actions p{font-size:10px}.kiss-choice-row button{font-size:11px;padding:9px 3px}}
+
+/* Persistent player profile dialog */
+.profile-modal{position:fixed;inset:0;z-index:30;display:grid;place-items:center;padding:18px;background:#10060ddc;backdrop-filter:blur(8px)}.profile-card{width:min(100%,340px);padding:22px;border:1px solid #f3c47766;border-radius:20px;background:linear-gradient(155deg,#492032,#21101a);box-shadow:0 15px 50px #000b;text-align:left}.profile-card h2{text-align:center}.profile-card p{font-size:13px;text-align:center}.profile-card label{display:block;margin:12px 0 5px;color:#f3c477;font-size:12px}.profile-card select,.profile-card input{width:100%;height:44px;padding:0 12px;border:1px solid #ffffff30;border-radius:10px;background:#19090f;color:#fff1e9;font-size:15px}.profile-card button{margin:16px 0 0}.profile-card .profile-error{min-height:16px;color:#ffb6c4;font-size:12px;margin:8px 0 0}
