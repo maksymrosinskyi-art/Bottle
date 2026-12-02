@@ -22,11 +22,11 @@
 </section>
 <section class="panel hidden" id="loading"><h2>Подключаемся…</h2><p>Ищем свободное место за столом.</p><div class="loader"></div></section>
 <section class="panel hidden game-screen" id="game">
-  <section class="profile-modal hidden" id="profileModal" aria-label="Профіль гравця"><form class="profile-card" id="profileForm"><h2>Твой профиль ❤️</h2><p>Выбери пол и дату рождения. Возраст рассчитается автоматически.</p><label for="profileGender">Пол</label><select id="profileGender" required><option value="">Выбрать…</option><option value="male">Мужчина</option><option value="female">Женщина</option></select><label for="profileBirthDate">Дата рождения</label><input id="profileBirthDate" type="date" required autocomplete="bday"><p id="profileError" class="profile-error"></p><button type="submit">Сохранить и играть</button></form></section>
+  <section class="profile-modal hidden" id="profileModal" aria-label="Профиль игрока"><form class="profile-card" id="profileForm"><h2>Твой профиль ❤️</h2><p>Выбери пол и дату рождения. Возраст рассчитается автоматически.</p><label for="profileGender">Пол</label><select id="profileGender" required><option value="">Выбрать…</option><option value="male">Мужчина</option><option value="female">Женщина</option></select><label for="profileBirthDate">Дата рождения</label><input id="profileBirthDate" type="date" required autocomplete="bday"><p id="profileError" class="profile-error"></p><button type="submit">Сохранить и играть</button></form></section>
   <header class="game-header"><div><small>ТВОЯ КОМНАТА</small><h2 id="roomName">Комната</h2></div><button id="tablesButton" class="tables-button" aria-label="Список столов">☷</button><b id="capacity">0/10</b></header>
   <p id="status">Ожидаем игроков…</p>
   <div class="game-layout">
-    <section class="table-panel" aria-label="Ігровий стіл">
+    <section class="table-panel" aria-label="Игровой стол">
       <div class="table-stage" id="tableStage">
         <div class="table-halo"></div>
         <div class="bottle" id="bottle" role="button" tabindex="0" aria-label="Натисни, щоб крутити пляшку">
@@ -47,11 +47,11 @@
       </div>
       <p class="result" id="result">Когда будет два игрока, можно начинать!</p>
     </section>
-    <section class="chat-panel" aria-label="Ігровий чат">
+    <section class="chat-panel" aria-label="Игровой чат">
       <div class="chat-heading"><div><strong>💬 Игровой чат</strong><small>Сообщения всего стола</small></div><span id="chatOnline">0/10</span></div>
       <div class="chat-messages" id="chatMessages" aria-live="polite"><div class="chat-empty">Поздоровайся с игроками 👋</div></div>
       <form class="chat-form" id="chatForm">
-        <input id="chatInput" type="text" maxlength="300" autocomplete="off" placeholder="Напиши сообщение…" aria-label="Повідомлення в чат">
+        <input id="chatInput" type="text" maxlength="300" autocomplete="off" placeholder="Напиши сообщение…" aria-label="Сообщение в чат">
         <button type="submit" aria-label="Отправить сообщение">➤</button>
       </form>
     </section>
