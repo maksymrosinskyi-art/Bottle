@@ -215,3 +215,22 @@ body{position:static!important;left:auto!important;top:auto!important;transform:
 .player-gift.gift-santaHat{top:-17px;left:50%;transform:translateX(-50%)}
 .player-gift.gift-corner.whisky{right:-13px;bottom:-13px}
 .player-gift.gift-corner.roses{right:7px;bottom:-13px}
+
+/* Поцелуй остаётся наклейкой на аватаре, а число — отдельным счётчиком. */
+.player-gift.gift-corner.roses{right:-13px!important;bottom:-13px!important}
+.kiss-sticker{position:absolute;z-index:11;left:-9px;bottom:-9px;font-size:19px;line-height:1;filter:drop-shadow(0 1px 3px #000b);pointer-events:none}
+
+
+/* Stable game viewport: opening the mobile keyboard resizes the layout instead of scrolling the table over the chat. */
+body.game-active{height:var(--app-height,100dvh);min-height:var(--app-height,100dvh);padding:0;display:block;overflow:hidden;overscroll-behavior:none}
+body.game-active .app{height:var(--app-height,100dvh);max-width:900px;margin:0 auto;padding:8px;display:flex;flex-direction:column;overflow:hidden}
+body.game-active .game-screen{height:100%;min-height:0;flex:1 1 auto;width:100%;padding:8px;overflow:hidden}
+body.game-active .game-layout{grid-template-rows:minmax(0,1.15fr) minmax(112px,.85fr);min-height:0;overflow:hidden}
+body.game-active .table-panel,body.game-active .chat-panel{min-width:0;min-height:0;max-width:100%;overflow:hidden}
+body.game-active .table-stage{width:min(100%,calc(var(--app-height,100dvh)*.48),390px);max-height:100%;flex-shrink:1}
+body.game-active .chat-panel{height:100%;}
+body.game-active .chat-messages{min-height:0;overflow-y:auto;overscroll-behavior:contain}
+body.game-active.chat-focused .game-layout{grid-template-rows:minmax(110px,.72fr) minmax(125px,1.28fr)}
+body.game-active.chat-focused .table-stage{width:min(100%,calc(var(--app-height,100dvh)*.34),290px)}
+@media(min-width:650px) and (orientation:landscape){body.game-active .game-layout{grid-template-columns:minmax(0,58fr) minmax(230px,42fr);grid-template-rows:minmax(0,1fr)}body.game-active .table-stage{width:min(100%,calc(var(--app-height,100dvh)*.65),440px)}body.game-active.chat-focused .game-layout{grid-template-columns:minmax(0,50fr) minmax(230px,50fr)}}
+@media(max-height:520px){body.game-active .game-header h2{font-size:14px}body.game-active #status{font-size:10px;margin:1px 0 2px}body.game-active .game-layout{grid-template-rows:minmax(90px,.8fr) minmax(105px,1.2fr)}body.game-active .result{min-height:16px;font-size:10px}}
