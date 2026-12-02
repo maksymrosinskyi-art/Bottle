@@ -89,3 +89,9 @@ body{display:block;padding:0;overflow:hidden;background:radial-gradient(circle a
 .kiss-actions{max-width:270px}
 @media(min-width:600px){.app{max-width:900px;padding:16px}.game-screen{padding:16px}.table-stage{width:min(100%,min(58vh,470px))}.chat-message p{font-size:13px}}
 @media(max-height:650px){.app{padding:7px}.game-screen{padding:8px}.game-layout{gap:5px}.table-stage{width:min(100%,min(48vh,320px))}.chat-heading{padding:6px 10px}.chat-messages{padding:5px 8px;gap:4px}.chat-form{padding:5px}.game-footer{font-size:8px}}
+
+/* Turn order, consistent seats and bottle direction */
+.player-seat .turn-indicator{font-size:9px;color:#f3c477;white-space:nowrap;margin-top:-2px}
+.bottle.turn{animation:bottle-spin-to-target 2.6s cubic-bezier(.12,.7,.15,1) both}
+@keyframes bottle-spin-to-target{0%{transform:translate(-50%,-50%) rotate(0)}100%{transform:translate(-50%,-50%) rotate(calc(1800deg + var(--target-angle,0deg)))}}
+.kiss-count .kiss-emoji{font-size:28px}
