@@ -14,3 +14,8 @@
 .kiss-count{position:absolute;top:-9px;right:-9px;display:flex;align-items:center;justify-content:center;width:27px;height:27px;background:#32101e;border:1px solid #f3c477;border-radius:50%;color:#fff;text-shadow:0 1px 3px #000;font-size:11px;line-height:1;z-index:4}
 .kiss-count span{font-size:19px;line-height:1}
 .kiss-count b{position:absolute;font-size:9px;right:-3px;bottom:-3px;min-width:13px;height:13px;display:grid;place-items:center;border-radius:50%;background:#f3c477;color:#260e16;text-shadow:none;border:1px solid #32101e}
+
+/* Tap the bottle to spin */
+.bottle{cursor:pointer;touch-action:manipulation;user-select:none;-webkit-tap-highlight-color:transparent}
+.bottle.not-ready{cursor:default;opacity:.72}
+.bottle:active:not(.not-ready){filter:drop-shadow(0 0 14px #f3c477)}
