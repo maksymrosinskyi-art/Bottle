@@ -139,3 +139,32 @@ body{position:fixed;left:50%;top:0;transform:translateX(-50%);padding:0!importan
 .tables-title{display:flex;align-items:center;justify-content:space-between}.tables-title h2{font-size:18px}.tables-title button{width:32px;height:32px;margin:0;padding:0;background:#47202f;color:#fff}
 .tables-list{max-height:520px;overflow:auto;display:flex;flex-direction:column;gap:7px;margin-top:12px}
 .table-row{display:flex;justify-content:space-between;align-items:center;padding:10px 12px;border:1px solid #ffffff20;border-radius:10px;background:#ffffff0b;font-size:13px}.table-row b{color:#f3c477}
+
+/* Адаптивний макет: зберігаємо порядок елементів і враховуємо клавіатуру телефона */
+html,body{width:100%!important;min-width:0!important;max-width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;overflow:hidden!important}
+body{position:static!important;left:auto!important;top:auto!important;transform:none!important;padding:0!important;display:block!important}
+.app{width:min(100%,760px)!important;min-width:0!important;max-width:760px!important;height:var(--app-height,100dvh)!important;min-height:0!important;max-height:none!important;margin:0 auto!important;padding:clamp(6px,2vw,14px)!important;gap:clamp(4px,1vh,8px)!important}
+.game-screen{width:100%!important;height:100%!important;min-height:0!important;max-height:none!important;padding:clamp(7px,2vw,12px)!important;overflow:hidden!important}
+.game-layout{grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,56fr) minmax(150px,44fr)!important;gap:clamp(5px,1vh,8px)!important}
+.table-panel{min-height:0!important;overflow:visible!important}
+.table-stage{width:min(100%,calc(var(--app-height,100dvh)*.40),390px)!important;height:auto!important;max-width:100%!important;max-height:calc(100% - 8px)!important;aspect-ratio:1/1!important;flex:0 1 auto!important}
+.chat-panel{min-height:150px!important;min-width:0!important}
+.chat-messages{min-height:0!important;overscroll-behavior:contain}
+.chat-form{position:relative!important;z-index:4!important;flex:0 0 auto!important;padding-bottom:max(8px,env(safe-area-inset-bottom))!important;background:#24101b!important}
+.chat-form input{font-size:16px!important;color:#fff!important;background:#19090f!important;opacity:1!important;-webkit-text-fill-color:#fff!important}
+.profile-card input[type=date]{color-scheme:dark!important;color:#fff!important;background:#19090f!important;-webkit-text-fill-color:#fff!important;min-height:48px!important;font-size:16px!important;opacity:1!important}
+.table-row{width:100%!important;margin:0!important;text-align:left!important;cursor:pointer!important;color:#fff1e9!important}
+.table-row:disabled{opacity:.55!important;cursor:default!important}
+.table-row.current{border-color:#f3c477!important;background:#f3c47718!important}
+.tables-card{width:min(100%,340px)!important;max-height:min(80%,620px)!important}
+.tables-list{max-height:calc(min(80dvh,620px) - 80px)!important}
+@media(min-width:650px) and (orientation:landscape){
+ .game-layout{grid-template-columns:minmax(0,58fr) minmax(230px,42fr)!important;grid-template-rows:minmax(0,1fr)!important}
+ .table-stage{width:min(100%,calc(var(--app-height,100dvh)*.72),440px)!important}
+ .chat-panel{min-height:0!important}
+}
+@media(max-height:620px) and (orientation:landscape){
+ .game-screen{padding:5px!important}.game-layout{gap:4px!important}
+ .table-stage{width:min(100%,calc(var(--app-height,100dvh)*.68),330px)!important}
+ .chat-heading{padding:5px 8px!important}.chat-form{padding:4px!important}
+}
