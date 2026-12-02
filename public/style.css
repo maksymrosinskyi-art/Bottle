@@ -244,3 +244,18 @@ body.game-active.chat-focused .table-stage{width:min(100%,calc(var(--app-height,
 .player-gift.gift-crown{top:-23px!important;left:50%!important;transform:translateX(-50%)!important}
 .player-gift.gift-crown>span{font-size:24px!important;line-height:1!important;filter:drop-shadow(0 2px 3px #000d)}
 .turn-indicator{display:none!important}
+
+/* Emoji customization: four tabs and clear positions around each avatar */
+.emoji-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;margin:0 0 10px}
+.emoji-tab{margin:0;padding:9px 2px;border:1px solid #e8a9b544;border-radius:10px;background:#ffffff0d;color:#e9cbd4;font-size:10px;font-weight:700}
+.emoji-tab.active{background:linear-gradient(90deg,#d94f70aa,#f3b66b88);border-color:#f3c477;color:#fff}
+.emoji-choice{min-width:0;min-height:48px;margin:0;padding:5px;border:1px solid #e8a9b533;border-radius:12px;background:#ffffff0d;color:white;display:grid;place-items:center}
+.emoji-choice span{font-size:clamp(25px,7vw,32px);line-height:1.2}
+#giftGrid:has(.emoji-choice){grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;max-height:calc(50dvh - 145px);overflow-y:auto;overscroll-behavior:contain;padding:2px}
+.player-emoji{position:absolute;z-index:22;display:grid;place-items:center;line-height:1;pointer-events:none;filter:drop-shadow(0 2px 3px #000d)}
+.player-emoji.emoji-hat{top:-25px;left:50%;transform:translateX(-50%);font-size:24px}
+.player-emoji.emoji-avatar{left:-10px;bottom:-10px;font-size:21px}
+.player-emoji.emoji-side{right:-16px;bottom:-13px;font-size:23px}
+.player-emoji.emoji-emotion{top:-14px;right:-13px;font-size:22px}
+.player-gift.gift-crown{display:none!important}
+@media(max-width:370px){.emoji-tabs{gap:3px}.emoji-tab{font-size:9px;padding:8px 1px}.emoji-choice{min-height:42px}#giftGrid:has(.emoji-choice){grid-template-columns:repeat(6,minmax(0,1fr))}}
