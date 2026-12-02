@@ -372,3 +372,14 @@ body.game-active .game-footer{color:#fff0d6!important;text-shadow:0 1px 3px #4a2
  body.game-active .player-name{max-width:55px!important;font-size:9px!important}
  body.game-active .bottle{width:42px!important;height:88px!important}
 }
+
+
+/* Larger player avatars: 1.5x previous reference size. */
+body.game-active .player-seat{width:clamp(72px,21vw,104px)!important}
+body.game-active .player-avatar{width:clamp(63px,18vw,87px)!important;height:clamp(63px,18vw,87px)!important;border-width:2px!important}
+body.game-active .player-name{max-width:clamp(68px,20vw,96px)!important;font-size:clamp(9px,2.5vw,12px)!important}
+@media(max-width:380px){
+ body.game-active .player-seat{width:70px!important}
+ body.game-active .player-avatar{width:60px!important;height:60px!important}
+ body.game-active .player-name{max-width:68px!important}
+}
