@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="uk">
+<html lang="ru">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
 <meta name="theme-color" content="#19090f">
-<title>Бутилочка ❤️</title>
+<title>Бутылочка ❤️</title>
 <link rel="stylesheet" href="/style.css">
 <script src="https://telegram.org/js/telegram-web-app.js"></script>
 </head>
@@ -12,21 +12,21 @@
 <main class="app">
 <section class="panel splash-screen" id="splash">
   <div class="logo">🍾</div>
-  <div class="splash-kicker">ГРА ДЛЯ КОМПАНІЇ</div>
-  <h1>БУТИЛОЧКА</h1>
-  <p class="subtitle">Романтика починається з одного обертання ❤️</p>
+  <div class="splash-kicker">ИГРА ДЛЯ КОМПАНИИ</div>
+  <h1>БУТЫЛОЧКА</h1>
+  <p class="subtitle">Романтика начинается с одного вращения ❤️</p>
   <div class="splash-art"><span>💋</span><span class="splash-bottle">🍾</span><span>💕</span></div>
-  <p class="splash-description">Збирай друзів за одним столом, крути пляшку та спілкуйся наживо.</p>
+  <p class="splash-description">Собирай друзей за одним столом, крути бутылочку и общайся вживую.</p>
   
-  <div class="splash-note">11 столів · до 10 гравців за столом</div>
+  <div class="splash-note">11 столов · до 10 игроков за столом</div>
 </section>
-<section class="panel hidden" id="loading"><h2>Підключаємося…</h2><p>Шукаємо вільне місце за столом.</p><div class="loader"></div></section>
+<section class="panel hidden" id="loading"><h2>Подключаемся…</h2><p>Ищем свободное место за столом.</p><div class="loader"></div></section>
 <section class="panel hidden game-screen" id="game">
-  <section class="profile-modal hidden" id="profileModal" aria-label="Профіль гравця"><form class="profile-card" id="profileForm"><h2>Твій профіль ❤️</h2><p>Обери стать і дату народження. Вік обчислюватиметься автоматично.</p><label for="profileGender">Стать</label><select id="profileGender" required><option value="">Обрати…</option><option value="male">Чоловік</option><option value="female">Жінка</option></select><label for="profileBirthDate">Дата народження</label><input id="profileBirthDate" type="date" required autocomplete="bday"><p id="profileError" class="profile-error"></p><button type="submit">Зберегти та грати</button></form></section>
-  <header class="game-header"><div><small>ТВОЯ КІМНАТА</small><h2 id="roomName">Кімната</h2></div><button id="tablesButton" class="tables-button" aria-label="Список столів">☷</button><b id="capacity">0/10</b></header>
-  <p id="status">Очікуємо гравців…</p>
+  <section class="profile-modal hidden" id="profileModal" aria-label="Профиль игрока"><form class="profile-card" id="profileForm"><h2>Твой профиль ❤️</h2><p>Выбери пол и дату рождения. Возраст рассчитается автоматически.</p><label for="profileGender">Пол</label><select id="profileGender" required><option value="">Выбрать…</option><option value="male">Мужчина</option><option value="female">Женщина</option></select><label for="profileBirthDate">Дата рождения</label><input id="profileBirthDate" type="date" required autocomplete="bday"><p id="profileError" class="profile-error"></p><button type="submit">Сохранить и играть</button></form></section>
+  <header class="game-header"><div><small>ТВОЯ КОМНАТА</small><h2 id="roomName">Комната</h2></div><button id="tablesButton" class="tables-button" aria-label="Список столов">☷</button><b id="capacity">0/10</b></header>
+  <p id="status">Ожидаем игроков…</p>
   <div class="game-layout">
-    <section class="table-panel" aria-label="Ігровий стіл">
+    <section class="table-panel" aria-label="Игровой стол">
       <div class="table-stage" id="tableStage">
         <div class="table-halo"></div>
         <div class="bottle" id="bottle" role="button" tabindex="0" aria-label="Натисни, щоб крутити пляшку">
@@ -38,28 +38,28 @@
             <path d="M25 10h14" stroke="#c3f5d0" stroke-width="2" stroke-linecap="round" opacity=".6"/>
           </svg>
         </div>
-        <div class="players-ring" id="players"></div><div class="wait-message hidden" id="waitMessage">Чекаємо на дівчину 💗</div>
+        <div class="players-ring" id="players"></div><div class="wait-message hidden" id="waitMessage">Ждём девушку 💗</div>
         <div class="kiss-actions hidden" id="kissActions">
           <div class="kiss-countdown hidden" id="kissCountdown"></div>
-          <p id="kissDecisionText">У вас обох є 30 секунд на рішення. Поцілунок буде лише за взаємної згоди.</p>
-          <div class="kiss-choice-row"><button id="declineKiss" class="decline">Відмовитися</button><button id="acceptKiss" class="accept">💋 Поцілувати</button></div>
+          <p id="kissDecisionText">У вас обоих есть 30 секунд на решение. Поцелуй будет только по взаимному согласию.</p>
+          <div class="kiss-choice-row"><button id="declineKiss" class="decline">Отказаться</button><button id="acceptKiss" class="accept">💋 Поцеловать</button></div>
         </div>
       </div>
-      <p class="result" id="result">Коли буде двоє гравців, можна починати!</p>
+      <p class="result" id="result">Когда будет два игрока, можно начинать!</p>
     </section>
-    <section class="chat-panel" aria-label="Ігровий чат">
-      <div class="chat-heading"><div><strong>💬 Ігровий чат</strong><small>Повідомлення всього столу</small></div><span id="chatOnline">0/10</span></div>
-      <div class="chat-messages" id="chatMessages" aria-live="polite"><div class="chat-empty">Привітайся з гравцями 👋</div></div>
+    <section class="chat-panel" aria-label="Игровой чат">
+      <div class="chat-heading"><div><strong>💬 Игровой чат</strong><small>Сообщения всего стола</small></div><span id="chatOnline">0/10</span></div>
+      <div class="chat-messages" id="chatMessages" aria-live="polite"><div class="chat-empty">Поздоровайся с игроками 👋</div></div>
       <form class="chat-form" id="chatForm">
-        <input id="chatInput" type="text" maxlength="300" autocomplete="off" placeholder="Напиши повідомлення…" aria-label="Повідомлення в чат">
-        <button type="submit" aria-label="Надіслати повідомлення">➤</button>
+        <input id="chatInput" type="text" maxlength="300" autocomplete="off" placeholder="Напиши сообщение…" aria-label="Сообщение в чат">
+        <button type="submit" aria-label="Отправить сообщение">➤</button>
       </form>
     </section>
   </div>
-  <div class="game-footer">Повага та добровільність ❤️</div>
+  <div class="game-footer">Уважение и добровольность ❤️</div>
 </section>
-<section class="tables-modal hidden" id="tablesModal"><div class="tables-card"><div class="tables-title"><h2>Список столів</h2><button id="closeTables" aria-label="Закрити">✕</button></div><div id="tablesList" class="tables-list"></div></div></section>
-<section class="panel hidden" id="error"><h2>Не вдалося підключитися</h2><p id="errorText"></p><button onclick="location.reload()">Спробувати ще</button></section>
+<section class="tables-modal hidden" id="tablesModal"><div class="tables-card"><div class="tables-title"><h2>Список столов</h2><button id="closeTables" aria-label="Закрыть">✕</button></div><div id="tablesList" class="tables-list"></div></div></section>
+<section class="panel hidden" id="error"><h2>Не удалось подключиться</h2><p id="errorText"></p><button onclick="location.reload()">Попробовать снова</button></section>
 </main>
 <script src="/script.js"></script>
 </body>
