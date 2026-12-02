@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#19090f">
+  <title>Бутылочка ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+    <div class="logo">🍾</div>
+
+    <h1>БУТЫЛОЧКА</h1>
+    <p class="subtitle">Романтика починається з одного обертання ❤️</p>
+
+    <section class="panel" id="home">
+      <h2>Ласкаво просимо!</h2>
+      <p>Збери друзів, запроси кохану людину
+      та почни романтичну гру.</p>
+
+      <button class="primary" onclick="createRoom()">
+        ❤️ СТВОРИТИ ГРУ
+      </button>
+
+      <button class="secondary" onclick="showJoin()">
+        🔗 ПРИЄДНАТИСЯ
+      </button>
+
+      <div class="mode">❤️ РОМАНТИКА · 🔥 18+ · 💋 ДЛЯ ПАР</div>
+    </section>
+
+    <section class="panel hidden" id="room">
+      <h2>🎉 Кімнату створено!</h2>
+      <p>Код запрошення:</p>
+      <div class="room-code" id="roomCode"></div>
+      <button class="primary" onclick="copyCode()">📋 СКОПІЮВАТИ КОД</button>
+      <button class="secondary" onclick="goHome()">← НАЗАД</button>
+    </section>
+
+    <section class="panel hidden" id="join">
+      <h2>🔗 Приєднання до гри</h2>
+      <input id="joinCode" placeholder="Введи код кімнати">
+      <button class="primary" onclick="joinRoom()">УВІЙТИ</button>
+      <button class="secondary" onclick="goHome()">← НАЗАД</button>
+    </section>
+
+    <footer>Гра для повнолітніх · 18+ · Повага та добровільність ❤️</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
