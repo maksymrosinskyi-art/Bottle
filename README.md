@@ -1,2 +1,1 @@
-# Bottle
-Romantic Bottle Game for Telegram
+# Bottle — multiplayer Telegram game\n\n10 open rooms, up to 12 players per room. Durable Object coordinates automatic room assignment and WebSocket broadcasts.\n\nDeploy with `npx wrangler deploy`. Before deployment set the Cloudflare Worker secret `BOT_TOKEN` to the Telegram bot token. Do not commit the token. Open the game using the Telegram bot menu button.\n
