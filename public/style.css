@@ -41,3 +41,51 @@
 .kiss-count{position:absolute;top:-13px;right:-13px;width:34px;height:34px;display:grid;place-items:center;background:transparent;border:0;border-radius:0;z-index:8;overflow:visible;text-shadow:none}
 .kiss-count .kiss-emoji{font-size:31px;line-height:1;filter:drop-shadow(0 1px 2px #000b)}
 .kiss-count .kiss-number{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-width:0;height:auto;padding:0;background:transparent;border:0;border-radius:0;color:#fff;font-size:11px;font-weight:900;line-height:1;text-align:center;text-shadow:0 1px 2px #4a1022,1px 0 2px #4a1022,-1px 0 2px #4a1022,0 -1px 2px #4a1022;pointer-events:none}
+
+
+/* Splash screen + 65/35 table and live chat layout */
+html,body{width:100%;height:100%;min-height:100%;margin:0}
+body{display:block;padding:0;overflow:hidden;background:radial-gradient(circle at 50% 0%,#64283b,#19090f 72%)}
+.app{width:100%;max-width:760px;height:100dvh;min-height:0;margin:0 auto;padding:12px;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.splash-screen{width:100%;max-width:440px;margin:auto;padding:28px 22px 24px;background:linear-gradient(155deg,#ffffff16,#ffffff08);border-color:#f3c47766}
+.splash-screen .logo{font-size:64px;filter:drop-shadow(0 8px 14px #0007)}
+.splash-kicker{font-size:10px;letter-spacing:3px;color:#e7a9bd;font-weight:800;margin-top:8px}
+.splash-screen h1{font-size:30px;margin:8px 0;color:#f3c477;letter-spacing:4px}
+.splash-screen .subtitle{margin:0 0 12px}
+.splash-art{height:100px;display:flex;align-items:center;justify-content:center;gap:25px;font-size:26px}
+.splash-bottle{font-size:62px;filter:drop-shadow(0 0 18px #65d68a88);animation:splashFloat 2.8s ease-in-out infinite}
+@keyframes splashFloat{50%{transform:translateY(-7px) rotate(9deg)}}
+.splash-description{font-size:13px;max-width:290px;margin:0 auto 15px}
+.start-button{max-width:290px;margin:8px auto 12px;padding:16px;background:linear-gradient(100deg,#df557d,#f3bd72);box-shadow:0 8px 24px #d94f7040}
+.splash-note{font-size:10px;color:#b996a2;letter-spacing:.5px}
+#loading{max-width:420px;width:100%;margin:auto}
+.game-screen{height:100%;min-height:0;padding:12px;display:flex;flex-direction:column;gap:5px;overflow:hidden}
+.game-header{flex:0 0 auto;padding:0 4px}
+.game-header h2{font-size:17px}
+#status{flex:0 0 auto;margin:3px 0 5px;font-size:12px}
+.game-layout{flex:1 1 auto;min-height:0;display:grid;grid-template-rows:minmax(0,65fr) minmax(0,35fr);gap:8px}
+.table-panel{position:relative;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;overflow:visible;border-radius:16px;background:radial-gradient(ellipse at center,#6a2b4025,#30121e0a 70%);border:1px solid #e8a9b51b}
+.table-stage{width:min(100%,min(55vh,390px));max-width:100%;height:auto;max-height:calc(100% - 24px);aspect-ratio:1/1;flex:0 1 auto;margin:0 auto}
+.table-halo{inset:13%}
+.result{flex:0 0 auto;min-height:22px;margin:2px 0 0;font-size:12px}
+.chat-panel{min-height:0;display:flex;flex-direction:column;text-align:left;border:1px solid #e8a9b544;border-radius:16px;background:linear-gradient(145deg,#ffffff12,#ffffff08);overflow:hidden}
+.chat-heading{flex:0 0 auto;display:flex;align-items:center;justify-content:space-between;padding:9px 12px;border-bottom:1px solid #ffffff14}
+.chat-heading strong{display:block;font-size:13px;color:#ffe2e9}
+.chat-heading small{display:block;font-size:10px;color:#b995a1;margin-top:2px}
+.chat-heading>span{font-size:11px;color:#f3c477;background:#47202f;border-radius:12px;padding:5px 8px}
+.chat-messages{flex:1 1 auto;min-height:0;overflow-y:auto;padding:8px 10px;display:flex;flex-direction:column;gap:7px;overscroll-behavior:contain}
+.chat-empty{margin:auto;color:#b995a1;font-size:12px;text-align:center}
+.chat-message{max-width:88%;align-self:flex-start;padding:6px 9px;border-radius:11px 11px 11px 3px;background:#ffffff12;overflow-wrap:anywhere}
+.chat-message.own{align-self:flex-end;background:#7d3450aa;border-radius:11px 11px 3px 11px}
+.chat-meta{display:flex;gap:10px;align-items:center;margin-bottom:2px}
+.chat-meta strong{font-size:10px;color:#f3c477}
+.chat-meta time{font-size:9px;color:#b995a1}
+.chat-message p{margin:0;color:#fff0f3;font-size:12px;line-height:1.35;white-space:pre-wrap}
+.chat-form{flex:0 0 auto;display:flex;gap:7px;padding:8px;border-top:1px solid #ffffff14}
+.chat-form input{flex:1;min-width:0;height:38px;border:1px solid #ffffff22;border-radius:11px;background:#19090f99;color:#fff1e9;padding:0 11px;font-size:13px;outline:none}
+.chat-form input:focus{border-color:#e8a9b588}
+.chat-form button{width:42px;height:38px;flex:0 0 42px;margin:0;padding:0;border-radius:11px;font-size:19px}
+.game-footer{flex:0 0 auto;text-align:center;color:#a98b95;font-size:9px;padding-top:2px}
+.kiss-actions{max-width:270px}
+@media(min-width:600px){.app{max-width:900px;padding:16px}.game-screen{padding:16px}.table-stage{width:min(100%,min(58vh,470px))}.chat-message p{font-size:13px}}
+@media(max-height:650px){.app{padding:7px}.game-screen{padding:8px}.game-layout{gap:5px}.table-stage{width:min(100%,min(48vh,320px))}.chat-heading{padding:6px 10px}.chat-messages{padding:5px 8px;gap:4px}.chat-form{padding:5px}.game-footer{font-size:8px}}
