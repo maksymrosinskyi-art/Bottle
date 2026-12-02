@@ -209,3 +209,9 @@ body{position:static!important;left:auto!important;top:auto!important;transform:
 /* Один активный подарок над аватаром; четыре варианта в панели */
 .gift-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
 .player-gift.gift-santaHat{top:-17px;left:50%;transform:translateX(-50%)}
+
+/* Категории подарков: шапки сверху, предметы сбоку, поцелуй в счётчике */
+.gift-grid{grid-template-columns:repeat(5,minmax(0,1fr))}
+.player-gift.gift-santaHat{top:-17px;left:50%;transform:translateX(-50%)}
+.player-gift.gift-corner.whisky{right:-13px;bottom:-13px}
+.player-gift.gift-corner.roses{right:7px;bottom:-13px}
