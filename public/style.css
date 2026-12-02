@@ -264,3 +264,55 @@ body.game-active.chat-focused .table-stage{width:min(100%,calc(var(--app-height,
 .music-list{min-height:70px;max-height:36dvh;overflow:auto;display:flex;flex-direction:column;gap:7px}.music-empty{font-size:12px;color:#cda8b5;text-align:center}.music-item{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px;border:1px solid #ffffff20;border-radius:10px;background:#ffffff0b;font-size:11px;color:#f8dce5}.music-item a{color:#f3c477;white-space:nowrap}
 #musicButton{font-size:19px}
 @media(max-width:370px){.social-card{padding:11px}.music-item{font-size:10px}.music-item a{font-size:10px}}
+
+
+/* Reference-inspired table: warm wooden surface and players seated around its edges. */
+body.game-active{background:#21130d!important}
+body.game-active .game-screen{background:linear-gradient(180deg,#291720,#170b12)!important}
+body.game-active .table-panel{border:0!important;background:transparent!important;border-radius:16px!important;padding:0!important}
+body.game-active .table-stage{
+  width:100%!important;height:100%!important;max-width:none!important;max-height:none!important;
+  aspect-ratio:auto!important;flex:1 1 auto!important;margin:0!important;border-radius:18px!important;
+  overflow:visible!important;
+  background:
+    repeating-linear-gradient(2deg,transparent 0 17px,rgba(74,35,13,.13) 18px 20px,transparent 21px 34px),
+    repeating-linear-gradient(178deg,rgba(255,220,157,.07) 0 2px,transparent 3px 25px),
+    linear-gradient(90deg,#9b5b2c 0%,#bd7b42 18%,#a96735 43%,#c18449 68%,#945329 100%)!important;
+  border:5px solid #633719!important;
+  box-shadow:inset 0 0 0 2px #e1aa6d88,inset 0 0 30px #4a210c66,0 5px 16px #0008!important;
+}
+body.game-active .table-halo{display:none!important}
+body.game-active .players-ring{inset:0!important}
+body.game-active .player-seat{width:clamp(54px,17vw,76px)!important;gap:3px!important}
+body.game-active .player-avatar{
+  width:clamp(40px,11vw,52px)!important;height:clamp(40px,11vw,52px)!important;
+  border:2px solid #f1d3a6!important;border-radius:11px!important;
+  background:linear-gradient(145deg,#704b37,#3a251d)!important;
+  box-shadow:0 3px 9px #28130799,0 0 0 2px #4a291b88!important;
+}
+body.game-active .player-avatar img{border-radius:8px!important}
+body.game-active .player-name{
+  max-width:clamp(54px,17vw,76px)!important;color:#fff4e5!important;
+  font-size:clamp(9px,2.5vw,11px)!important;font-weight:700!important;
+  opacity:1!important;text-shadow:0 1px 3px #32190c!important;
+}
+body.game-active .player-seat.is-me .player-avatar{border-color:#ffe08c!important;box-shadow:0 0 0 2px #ffe08c66,0 3px 9px #28130799!important}
+body.game-active .player-seat.is-me .player-name{color:#ffe08c!important}
+body.game-active .bottle{z-index:4!important;width:32px!important;height:70px!important;filter:drop-shadow(0 5px 5px #321707bb)!important}
+body.game-active .table-panel .result{color:#ffe0a6!important;text-shadow:0 1px 3px #0009!important}
+body.game-active .chat-panel{border-color:#9c613b!important;background:linear-gradient(145deg,#4a2b20,#291812)!important}
+body.game-active .chat-heading{border-color:#ffffff20!important}
+body.game-active .chat-heading strong{color:#ffe5c7!important}
+body.game-active .chat-message{background:#ffffff18!important}
+body.game-active .chat-message.own{background:#865034aa!important}
+body.game-active .chat-form{background:#291812!important}
+body.game-active .chat-form input{border-color:#b17a50!important;background:#1e110c!important}
+body.game-active .tables-button{border-color:#bd8a58!important;background:#54301f!important;color:#ffe0a6!important}
+@media(max-width:380px){
+  body.game-active .player-seat{width:54px!important}
+  body.game-active .player-avatar{width:40px!important;height:40px!important}
+  body.game-active .player-name{max-width:56px!important;font-size:9px!important}
+}
+@media(min-width:650px) and (orientation:landscape){
+  body.game-active .table-stage{height:100%!important}
+}
