@@ -168,3 +168,8 @@ body{position:static!important;left:auto!important;top:auto!important;transform:
  .table-stage{width:min(100%,calc(var(--app-height,100dvh)*.68),330px)!important}
  .chat-heading{padding:5px 8px!important}.chat-form{padding:4px!important}
 }
+
+/* Увеличенный счётчик поцелуев — вдвое заметнее на аватаре */
+.kiss-count{width:34px!important;height:34px!important;top:-14px!important;right:-14px!important}
+.kiss-count .kiss-emoji{font-size:28px!important}
+.kiss-count .kiss-number{font-size:11px!important}
