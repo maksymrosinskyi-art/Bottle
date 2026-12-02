@@ -22,6 +22,7 @@
 </section>
 <section class="panel hidden" id="loading"><h2>Підключаємося…</h2><p>Шукаємо місце за єдиним столом.</p><div class="loader"></div></section>
 <section class="panel hidden game-screen" id="game">
+  <section class="profile-modal hidden" id="profileModal" aria-label="Профіль гравця"><form class="profile-card" id="profileForm"><h2>Твій профіль ❤️</h2><p>Обери стать і вкажи вік. Дані збережуться для наступних входів.</p><label for="profileGender">Стать</label><select id="profileGender" required><option value="">Обрати…</option><option value="male">Чоловік</option><option value="female">Жінка</option></select><label for="profileAge">Вік</label><input id="profileAge" type="number" min="1" max="120" inputmode="numeric" placeholder="Твій вік" required><p id="profileError" class="profile-error"></p><button type="submit">Зберегти та грати</button></form></section>
   <header class="game-header"><div><small>ТВОЯ КІМНАТА</small><h2 id="roomName">Кімната</h2></div><b id="capacity">0/10</b></header>
   <p id="status">Очікуємо гравців…</p>
   <div class="game-layout">
