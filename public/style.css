@@ -394,7 +394,7 @@ body.game-active .player-name{max-width:clamp(68px,20vw,96px)!important;font-siz
 .emoji-hat{top:-30px!important;font-size:28px!important}
 .emoji-emotion{animation:emotion-bounce 1.15s ease-in-out infinite;transform-origin:center}
 @keyframes emotion-bounce{0%,100%{transform:translateY(0) scale(1) rotate(0)}25%{transform:translateY(-5px) scale(1.14) rotate(-8deg)}50%{transform:translateY(0) scale(.96) rotate(7deg)}75%{transform:translateY(-3px) scale(1.08) rotate(-4deg)}}
-.bottle{font-size:clamp(87px,27vw,117px)!important}
+.bottle{width:57px!important;height:111px!important;font-size:clamp(87px,27vw,117px)!important}
 .emoji-card{max-height:76dvh}#emojiPanel{display:block}#emojiPanel.hidden{display:none}
 .youtube-duration{font-size:10px!important;color:#ffe0a6!important;font-weight:700}
 .mini-music{position:fixed;z-index:95;left:8px;right:8px;bottom:max(8px,env(safe-area-inset-bottom));display:flex;align-items:center;gap:5px;min-height:58px;padding:7px 8px;border:1px solid #d5a56d;border-radius:14px;background:linear-gradient(145deg,#43271c,#24140f);box-shadow:0 5px 20px #0008;color:#fff0d6;overflow:hidden}
