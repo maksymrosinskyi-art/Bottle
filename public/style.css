@@ -234,3 +234,13 @@ body.game-active.chat-focused .game-layout{grid-template-rows:minmax(110px,.72fr
 body.game-active.chat-focused .table-stage{width:min(100%,calc(var(--app-height,100dvh)*.34),290px)}
 @media(min-width:650px) and (orientation:landscape){body.game-active .game-layout{grid-template-columns:minmax(0,58fr) minmax(230px,42fr);grid-template-rows:minmax(0,1fr)}body.game-active .table-stage{width:min(100%,calc(var(--app-height,100dvh)*.65),440px)}body.game-active.chat-focused .game-layout{grid-template-columns:minmax(0,50fr) minmax(230px,50fr)}}
 @media(max-height:520px){body.game-active .game-header h2{font-size:14px}body.game-active #status{font-size:10px;margin:1px 0 2px}body.game-active .game-layout{grid-template-rows:minmax(90px,.8fr) minmax(105px,1.2fr)}body.game-active .result{min-height:16px;font-size:10px}}
+
+
+/* Более широкое расположение игроков и видимые подарки */
+.table-halo{display:none!important}
+.player-seat{z-index:5!important}
+.player-avatar{overflow:visible!important}
+.player-gift{z-index:20!important}
+.player-gift.gift-crown{top:-23px!important;left:50%!important;transform:translateX(-50%)!important}
+.player-gift.gift-crown>span{font-size:24px!important;line-height:1!important;filter:drop-shadow(0 2px 3px #000d)}
+.turn-indicator{display:none!important}
