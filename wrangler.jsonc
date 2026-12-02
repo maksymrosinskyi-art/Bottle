@@ -1,8 +1,8 @@
 {
-  "name": "bottle",
-  "compatibility_date": "2026-12-02",
-  "assets": {
-    "directory": "./",
-    "not_found_handling": "single-page-application"
-  }
+"name":"bottle2",
+"main":"worker.js",
+"compatibility_date":"2026-12-02",
+"assets":{"directory":"./public","binding":"ASSETS","not_found_handling":"single-page-application"},
+"durable_objects":{"bindings":[{"name":"GAME","class_name":"GameCoordinator"}]},
+"migrations":[{"tag":"v1","new_sqlite_classes":["GameCoordinator"]}]
 }
