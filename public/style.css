@@ -89,3 +89,33 @@ body{display:block;padding:0;overflow:hidden;background:radial-gradient(circle a
 .kiss-actions{max-width:270px}
 @media(min-width:600px){.app{max-width:900px;padding:16px}.game-screen{padding:16px}.table-stage{width:min(100%,min(58vh,470px))}.chat-message p{font-size:13px}}
 @media(max-height:650px){.app{padding:7px}.game-screen{padding:8px}.game-layout{gap:5px}.table-stage{width:min(100%,min(48vh,320px))}.chat-heading{padding:6px 10px}.chat-messages{padding:5px 8px;gap:4px}.chat-form{padding:5px}.game-footer{font-size:8px}}
+
+/* Turn order, consistent seats and bottle direction */
+.player-seat .turn-indicator{font-size:9px;color:#f3c477;white-space:nowrap;margin-top:-2px}
+.bottle.turn{animation:bottle-spin-to-target 2.6s cubic-bezier(.12,.7,.15,1) both}
+@keyframes bottle-spin-to-target{0%{transform:translate(-50%,-50%) rotate(0)}100%{transform:translate(-50%,-50%) rotate(calc(1800deg + var(--target-angle,0deg)))}}
+.kiss-count .kiss-emoji{font-size:28px}
+
+/* Automatic fit for different phone sizes and orientation */
+.app{height:100svh;height:100dvh;padding:clamp(6px,2.2vw,16px);gap:clamp(5px,1.4vh,10px)}
+.game-screen{padding:clamp(7px,2vw,14px)}
+.game-layout{gap:clamp(5px,1.2vh,9px)}
+.table-stage{width:min(100%,calc(100dvh * .43),430px);max-height:calc(100% - 12px)}
+.player-seat{width:clamp(48px,15vw,68px)}
+.player-avatar{width:clamp(36px,11vw,48px);height:clamp(36px,11vw,48px)}
+.player-name{font-size:clamp(8px,2.4vw,10px);max-width:clamp(48px,16vw,74px)}
+.kiss-actions{width:min(270px,86%);max-width:86%}
+@media(max-height:720px){.table-stage{width:min(100%,calc(100dvh * .39),360px)}.game-screen{padding:7px}.game-header h2{font-size:15px}.chat-heading{padding:6px 9px}.chat-form{padding:6px}.result{font-size:11px}}
+@media(orientation:landscape) and (max-height:560px){
+  .app{max-width:1100px;padding:6px}
+  .game-screen{padding:7px}
+  .game-layout{grid-template-columns:minmax(0,65fr) minmax(190px,35fr);grid-template-rows:minmax(0,1fr)}
+  .table-stage{width:min(100%,calc(100dvh * .76),420px);max-height:calc(100% - 12px)}
+  .table-panel{min-width:0}
+  .chat-panel{min-width:0}
+  .chat-heading{padding:5px 8px}
+  .chat-messages{padding:5px 7px;gap:4px}
+  .chat-message p{font-size:11px}
+  .chat-form{padding:5px}
+}
+@media(max-width:350px){.game-screen{padding:6px}.player-seat{width:45px}.player-avatar{width:34px;height:34px}.player-name{max-width:48px;font-size:8px}.kiss-actions p{font-size:10px}.kiss-choice-row button{font-size:11px;padding:9px 3px}}
