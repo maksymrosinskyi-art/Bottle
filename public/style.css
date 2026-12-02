@@ -27,3 +27,17 @@
 .kiss-choice-row button{flex:1;width:50%;margin:5px 0;padding:13px 8px;font-size:13px}
 .kiss-choice-row .decline{order:0}
 .kiss-choice-row .accept{order:1}
+
+/* Centered subtle consent popup over the bottle */
+.table-stage{overflow:visible}
+.kiss-actions{position:absolute;z-index:8;left:50%;top:50%;transform:translate(-50%,-50%);width:min(270px,82%);margin:0;padding:12px 13px;background:rgba(42,16,29,.94);border:1px solid #e8a9b555;border-radius:16px;box-shadow:0 8px 26px #0008;backdrop-filter:blur(8px)}
+.kiss-actions p{font-size:11px;line-height:1.35;margin:5px 0 8px}
+.kiss-actions .kiss-countdown{display:block;width:max-content;margin:0 auto 5px;padding:4px 10px;font-size:13px}
+.kiss-choice-row{display:flex;flex-direction:row;gap:8px;align-items:center}
+.kiss-choice-row button{flex:1;min-width:0;width:auto;margin:3px 0;padding:11px 5px;font-size:12px}
+.bottle{width:38px;height:74px}
+.player-avatar{overflow:visible}
+.player-avatar img{border-radius:10px;overflow:hidden}
+.kiss-count{position:absolute;top:-13px;right:-13px;width:34px;height:34px;display:grid;place-items:center;background:transparent;border:0;border-radius:0;z-index:8;overflow:visible;text-shadow:none}
+.kiss-count .kiss-emoji{font-size:31px;line-height:1;filter:drop-shadow(0 1px 2px #000b)}
+.kiss-count .kiss-number{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);min-width:0;height:auto;padding:0;background:transparent;border:0;border-radius:0;color:#fff;font-size:11px;font-weight:900;line-height:1;text-align:center;text-shadow:0 1px 2px #4a1022,1px 0 2px #4a1022,-1px 0 2px #4a1022,0 -1px 2px #4a1022;pointer-events:none}
