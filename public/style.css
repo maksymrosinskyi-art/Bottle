@@ -181,8 +181,8 @@ body{position:static!important;left:auto!important;top:auto!important;transform:
 .player-gift>b{font-size:8px;min-width:12px;padding:2px 3px;border-radius:8px;background:#32101e;color:#ffe7c0;border:1px solid #f3c477;text-align:center}
 .player-gift.gift-crown{top:-17px;left:50%;transform:translateX(-50%)}
 .player-gift.gift-corner{right:-13px;bottom:-12px}
-.player-gift.gift-corner.roses{right:-15px;bottom:-13px}
 .player-gift.gift-corner.whisky{right:-13px;bottom:-13px}
+.player-gift.gift-corner.roses{right:7px;bottom:-13px}
 .gift-sheet{position:fixed;z-index:35;left:0;right:0;bottom:0;height:50dvh;min-height:270px;max-height:430px;padding:10px 16px max(14px,env(safe-area-inset-bottom));border:1px solid #e8a9b566;border-bottom:0;border-radius:22px 22px 0 0;background:linear-gradient(155deg,rgba(72,29,49,.98),rgba(27,10,19,.99));box-shadow:0 -12px 38px #0009;backdrop-filter:blur(16px);text-align:left}
 .gift-sheet-handle{width:38px;height:4px;border-radius:8px;background:#e8a9b588;margin:0 auto 12px}
 .gift-sheet-head{display:flex;align-items:center;gap:10px;margin-bottom:16px}
@@ -200,3 +200,8 @@ body{position:static!important;left:auto!important;top:auto!important;transform:
 .gift-sheet-note{text-align:center;font-size:10px;color:#cda8b5;margin:15px 0 0}
 .gift-flight{position:fixed;z-index:60;font-size:30px;line-height:1;pointer-events:none;filter:drop-shadow(0 4px 7px #000b)}
 @media(max-width:370px){.gift-sheet{padding-left:10px;padding-right:10px}.gift-grid{gap:5px}.gift-option{padding-left:2px;padding-right:2px}.gift-option b{font-size:10px}.gift-option small{font-size:8px}.player-gift>span{font-size:15px}}
+
+/* Three gifts use distinct visible positions; whisky and roses never cover one another. */
+.gift-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.player-gift.gift-corner.whisky{right:-13px;bottom:-13px}
+.player-gift.gift-corner.roses{right:7px;bottom:-13px}
