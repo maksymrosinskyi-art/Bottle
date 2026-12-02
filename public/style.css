@@ -316,3 +316,59 @@ body.game-active .tables-button{border-color:#bd8a58!important;background:#54301
 @media(min-width:650px) and (orientation:landscape){
   body.game-active .table-stage{height:100%!important}
 }
+
+
+/* Reference layout pass: warm full-screen wood table and light chat, based on public preview. */
+:root{color-scheme:light}
+body.game-active{background:
+ repeating-linear-gradient(2deg,transparent 0 17px,rgba(74,35,13,.13) 18px 20px,transparent 21px 34px),
+ repeating-linear-gradient(178deg,rgba(255,220,157,.07) 0 2px,transparent 3px 25px),
+ linear-gradient(90deg,#9b5b2c 0%,#bd7b42 18%,#a96735 43%,#c18449 68%,#945329 100%)!important;color:#352014!important}
+body.game-active .app{max-width:760px!important;padding:0!important;gap:0!important}
+body.game-active .game-screen{background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;padding:8px 9px max(6px,env(safe-area-inset-bottom))!important;gap:3px!important}
+body.game-active .game-header{min-height:42px;padding:0 5px!important;align-items:center!important}
+body.game-active .game-header>div{margin-right:auto!important}
+body.game-active .game-header>div small{display:none!important}
+body.game-active .game-header h2{margin:0!important;color:#fff0d6!important;font-size:12px!important;font-weight:700!important;text-shadow:0 1px 3px #4a210c!important}
+body.game-active .game-header button.tables-button{width:38px!important;height:38px!important;flex:0 0 38px!important;margin:0 5px!important;border:1px solid #e8b36b!important;border-radius:50%!important;background:#d18b43!important;color:#fff4d8!important;box-shadow:0 2px 5px #5a2c1388!important}
+body.game-active .game-header #musicButton{font-size:18px!important}
+body.game-active .game-header #tablesButton{font-size:22px!important}
+body.game-active .game-header #capacity{min-width:34px!important;height:34px!important;display:grid!important;place-items:center!important;padding:0!important;border:0!important;border-radius:50%!important;background:#d18b43!important;color:#fff4d8!important;font-size:12px!important}
+body.game-active #status{margin:0!important;color:#fff1d9!important;text-shadow:0 1px 3px #4a210c!important;font-size:11px!important}
+body.game-active .game-layout{grid-template-rows:minmax(0,66fr) minmax(0,34fr)!important;gap:0!important}
+body.game-active .table-panel{border:0!important;border-radius:0!important;background:transparent!important;padding:0!important}
+body.game-active .table-stage{border:0!important;border-radius:0!important;box-shadow:none!important;background:transparent!important}
+body.game-active .table-stage:before{content:"";position:absolute;inset:0;z-index:-1;background:
+ repeating-linear-gradient(2deg,transparent 0 17px,rgba(74,35,13,.13) 18px 20px,transparent 21px 34px),
+ repeating-linear-gradient(178deg,rgba(255,220,157,.07) 0 2px,transparent 3px 25px),
+ linear-gradient(90deg,#9b5b2c 0%,#bd7b42 18%,#a96735 43%,#c18449 68%,#945329 100%)}
+body.game-active .player-seat{width:clamp(54px,16vw,74px)!important;gap:2px!important}
+body.game-active .player-avatar{width:clamp(42px,12vw,58px)!important;height:clamp(42px,12vw,58px)!important;border:2px solid #ead2ae!important;border-radius:9px!important;background:#755039!important;box-shadow:0 2px 8px #3a1c0c99!important}
+body.game-active .player-avatar img{border-radius:7px!important}
+body.game-active .player-name{max-width:clamp(54px,17vw,78px)!important;color:#fff4e5!important;font-size:clamp(9px,2.4vw,11px)!important;text-shadow:0 1px 3px #32190c!important}
+body.game-active .player-seat.is-me .player-avatar{border-color:#ffe08c!important;box-shadow:0 0 0 2px #ffe08c55,0 2px 8px #3a1c0c99!important}
+body.game-active .bottle{width:48px!important;height:100px!important;filter:drop-shadow(0 5px 5px #321707bb)!important}
+body.game-active .table-panel .result{color:#fff2d9!important;text-shadow:0 1px 3px #32190c!important}
+body.game-active .chat-panel{border:0!important;border-radius:13px 13px 0 0!important;background:#fff!important;color:#33251e!important;box-shadow:0 -2px 8px #4a210c33!important}
+body.game-active .chat-heading{padding:8px 11px!important;border-bottom:1px solid #e9e3df!important}
+body.game-active .chat-heading strong{color:#4b3327!important;font-size:13px!important}
+body.game-active .chat-heading small{color:#9a887d!important}
+body.game-active .chat-heading>span{background:#f2e7dc!important;color:#80502e!important}
+body.game-active .chat-messages{padding:8px 10px!important;gap:7px!important}
+body.game-active .chat-empty{color:#a99b92!important}
+body.game-active .chat-message{background:#f1eee9!important;border-radius:11px 11px 11px 3px!important}
+body.game-active .chat-message.own{background:#fce7d2!important}
+body.game-active .chat-meta strong{color:#8b552f!important}
+body.game-active .chat-meta time{color:#aa9a90!important}
+body.game-active .chat-message p{color:#3f342e!important}
+body.game-active .chat-form{padding:7px 9px!important;border-top:1px solid #eee8e3!important;background:#fff!important}
+body.game-active .chat-form input{border:0!important;border-radius:20px!important;background:#f3f1ef!important;color:#342a25!important;-webkit-text-fill-color:#342a25!important}
+body.game-active .chat-form button{border-radius:50%!important;background:#e8a34e!important;color:#fff!important}
+body.game-active .game-footer{color:#fff0d6!important;text-shadow:0 1px 3px #4a210c!important}
+@media(max-width:380px){
+ body.game-active .game-screen{padding-left:5px!important;padding-right:5px!important}
+ body.game-active .player-avatar{width:40px!important;height:40px!important}
+ body.game-active .player-seat{width:52px!important}
+ body.game-active .player-name{max-width:55px!important;font-size:9px!important}
+ body.game-active .bottle{width:42px!important;height:88px!important}
+}
