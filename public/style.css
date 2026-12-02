@@ -215,3 +215,7 @@ body{position:static!important;left:auto!important;top:auto!important;transform:
 .player-gift.gift-santaHat{top:-17px;left:50%;transform:translateX(-50%)}
 .player-gift.gift-corner.whisky{right:-13px;bottom:-13px}
 .player-gift.gift-corner.roses{right:7px;bottom:-13px}
+
+/* Поцелуй остаётся наклейкой на аватаре, а число — отдельным счётчиком. */
+.player-gift.gift-corner.roses{right:-13px!important;bottom:-13px!important}
+.kiss-sticker{position:absolute;z-index:11;left:-9px;bottom:-9px;font-size:19px;line-height:1;filter:drop-shadow(0 1px 3px #000b);pointer-events:none}
